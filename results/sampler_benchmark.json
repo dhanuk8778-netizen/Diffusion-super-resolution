@@ -1,0 +1,45 @@
+{
+  "reference": {
+    "sampler": "ddpm",
+    "num_steps": 200,
+    "time_per_sample_ms": 2858.588486500006,
+    "psnr_db": 23.144920349121094
+  },
+  "dpmpp_2m_karras": [
+    {
+      "num_steps": 5,
+      "time_per_sample_ms": 95.90839300000198,
+      "speedup_vs_reference": 29.80540489819225,
+      "psnr_db": 21.52728017171224,
+      "lpips_proxy_delta_vs_reference": 0.002187508080775539
+    },
+    {
+      "num_steps": 10,
+      "time_per_sample_ms": 169.33689983333502,
+      "speedup_vs_reference": 16.881072520599407,
+      "psnr_db": 21.363165855407715,
+      "lpips_proxy_delta_vs_reference": 0.0022869064608433596
+    },
+    {
+      "num_steps": 15,
+      "time_per_sample_ms": 245.030312000002,
+      "speedup_vs_reference": 11.66626472932044,
+      "psnr_db": 20.47185738881429,
+      "lpips_proxy_delta_vs_reference": 0.0027965907065663487
+    },
+    {
+      "num_steps": 25,
+      "time_per_sample_ms": 381.76571233333334,
+      "speedup_vs_reference": 7.487808344621766,
+      "psnr_db": 20.71388053894043,
+      "lpips_proxy_delta_vs_reference": 0.002695822448004037
+    },
+    {
+      "num_steps": 40,
+      "time_per_sample_ms": 588.1077933333358,
+      "speedup_vs_reference": 4.8606539802810875,
+      "psnr_db": 20.214315096537273,
+      "lpips_proxy_delta_vs_reference": 0.00228622702222007
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "bicubic": {
+    "name": "bicubic",
+    "mean_psnr_db": 34.037028312683105,
+    "mean_lpips_proxy": 0.00018164189386880026,
+    "num_samples": 10
+  },
+  "base_zero_shot": {
+    "name": "base_zero_shot",
+    "mean_psnr_db": 23.410578155517577,
+    "mean_lpips_proxy": 0.002506837632972747,
+    "num_samples": 10
+  },
+  "lora_finetuned": {
+    "name": "lora_finetuned",
+    "mean_psnr_db": 22.57983226776123,
+    "mean_lpips_proxy": 0.002960135554894805,
+    "num_samples": 10
+  }
+}

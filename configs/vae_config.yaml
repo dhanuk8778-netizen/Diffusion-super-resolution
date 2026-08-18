@@ -1,0 +1,16 @@
+seed: 42
+data:
+  num_samples: 160
+  image_size: 96
+model:
+  base: 32
+  latent_channels: 4
+  latent_scale: 0.4
+train:
+  epochs: 10
+  batch_size: 8
+  lr: 2.0e-4
+  kl_weight: 1.0e-5
+output:
+  checkpoint_dir: checkpoints
+  results_dir: results

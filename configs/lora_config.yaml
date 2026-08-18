@@ -1,0 +1,25 @@
+seed: 123
+vae:
+  base: 32
+  latent_channels: 4
+  latent_scale: 0.4
+model:
+  base: 40
+  time_dim: 160
+diffusion:
+  num_train_steps: 200
+data:
+  num_samples: 100
+  image_size: 96
+  scale: 4
+lora:
+  linear_r: 8
+  conv_r: 4
+  alpha_mult: 2
+train:
+  epochs: 20
+  batch_size: 8
+  lr: 3.0e-4
+output:
+  checkpoint_dir: checkpoints
+  results_dir: results

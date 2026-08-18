@@ -1,0 +1,130 @@
+{
+  "config": {
+    "seed": 42,
+    "vae": {
+      "base": 32,
+      "latent_channels": 4,
+      "latent_scale": 0.4
+    },
+    "data": {
+      "num_samples": 120,
+      "image_size": 96,
+      "scale": 4
+    },
+    "model": {
+      "base": 40,
+      "time_dim": 160
+    },
+    "diffusion": {
+      "num_train_steps": 200
+    },
+    "train": {
+      "epochs": 24,
+      "batch_size": 8,
+      "lr": 0.0002
+    },
+    "output": {
+      "checkpoint_dir": "checkpoints",
+      "results_dir": "results"
+    }
+  },
+  "domain": "a",
+  "history": [
+    {
+      "epoch": 1,
+      "noise_mse": 0.9037404338518779
+    },
+    {
+      "epoch": 2,
+      "noise_mse": 0.6317510485649109
+    },
+    {
+      "epoch": 3,
+      "noise_mse": 0.45701367060343423
+    },
+    {
+      "epoch": 4,
+      "noise_mse": 0.3136778950691223
+    },
+    {
+      "epoch": 5,
+      "noise_mse": 0.2677237202723821
+    },
+    {
+      "epoch": 6,
+      "noise_mse": 0.19748366375764212
+    },
+    {
+      "epoch": 7,
+      "noise_mse": 0.1777566154797872
+    },
+    {
+      "epoch": 8,
+      "noise_mse": 0.15441979517539342
+    },
+    {
+      "epoch": 9,
+      "noise_mse": 0.1316339910030365
+    },
+    {
+      "epoch": 10,
+      "noise_mse": 0.12005615532398224
+    },
+    {
+      "epoch": 11,
+      "noise_mse": 0.11727692981561025
+    },
+    {
+      "epoch": 12,
+      "noise_mse": 0.10229812214771906
+    },
+    {
+      "epoch": 13,
+      "noise_mse": 0.13428469200929005
+    },
+    {
+      "epoch": 14,
+      "noise_mse": 0.10910691916942597
+    },
+    {
+      "epoch": 15,
+      "noise_mse": 0.10913945982853572
+    },
+    {
+      "epoch": 16,
+      "noise_mse": 0.10178924302260081
+    },
+    {
+      "epoch": 17,
+      "noise_mse": 0.12116055935621262
+    },
+    {
+      "epoch": 18,
+      "noise_mse": 0.10969239821036657
+    },
+    {
+      "epoch": 19,
+      "noise_mse": 0.09718671192725499
+    },
+    {
+      "epoch": 20,
+      "noise_mse": 0.07600791106621424
+    },
+    {
+      "epoch": 21,
+      "noise_mse": 0.07704997708400091
+    },
+    {
+      "epoch": 22,
+      "noise_mse": 0.06412956540783246
+    },
+    {
+      "epoch": 23,
+      "noise_mse": 0.061638760815064114
+    },
+    {
+      "epoch": 24,
+      "noise_mse": 0.07513040726383527
+    }
+  ]
+}
